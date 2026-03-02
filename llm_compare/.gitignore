@@ -1,0 +1,16 @@
+# API keys - NEVER commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated
+app_screenshot.png
+AI_Journey_Post7_LLM_Compare.pdf
